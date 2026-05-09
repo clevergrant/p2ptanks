@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P2P Tanks</title>
+    <style>
+      html, body { margin: 0; padding: 0; height: 100%; background: #000; overflow: hidden; }
+      canvas#screen { display: block; width: 100vw; height: 100vh; }
+      #weapon-select {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        font: 14px Ubuntu, monospace;
+        background: rgba(0, 0, 0, 0.55);
+        color: #fff;
+        border: 1px solid #888;
+        padding: 6px 10px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="screen"></canvas>
+    <select id="weapon-select">
+      <option value="shell">Shell</option>
+      <option value="bigShell">Big Shell</option>
+      <option value="babyNuke">Baby Nuke</option>
+      <option value="cluster">Cluster Bomb</option>
+      <option value="funky">Funky Bomb</option>
+      <option value="roller">Roller</option>
+      <option value="tracer">Tracer</option>
+      <option value="dirtMound">Dirt Mound</option>
+      <option value="dirtWall">Dirt Wall</option>
+      <option value="teleport">Teleport</option>
+    </select>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
