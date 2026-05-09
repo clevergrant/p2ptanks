@@ -1,0 +1,3 @@
+[submodule "vendors/easy-p2p-netcode"]
+	path = vendors/easy-p2p-netcode
+	url = https://github.com/clevergrant/easy-p2p-netcode.git
